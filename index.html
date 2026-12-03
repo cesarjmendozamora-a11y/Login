@@ -10,9 +10,20 @@
 <body>
     <main> 
         <div>
+            <h1>Iniciar Sesión</h1>
             <form action="">
-
+                <div>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="Ej. jhon@example.com" />
+                </div>
+                <div>
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="*****" />
+                </div>
+                <button type="submit">Iniciar sesión</button>
             </form>
+            <a href="/register">¿Aún no tienes cuenta? crear una</a>
+            <a href="/forgot">¿Olvide mi contraseña? restablecer</a>
         </div>
     </main>
 </body>
