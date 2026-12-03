@@ -5,6 +5,13 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root {
+    --main-color: #000000;
+    --secondary-color: #ffd700;
+    --white: #ffffff;
+}
+
 html {
     box-sizing: inherit;
     font-size: 62.5%;
@@ -13,7 +20,7 @@ html {
 body {
     font-size: 1.875rem;
     font-family: 'Open Sans', sans-serif;
-    background-color: #000;
+    background-color: var(--main-color);
 }
 
 :is(h1, h2, h3, h4) {
@@ -42,7 +49,7 @@ a {
 }
 
 .login__title{
-    color: #ffd700;
+    color: var(--secondary-color);
     text-align: center;
     font-size: 3.2rem;
     margin-bottom: 3.6rem;
@@ -55,15 +62,17 @@ a {
 
 .login__link{
     display: block;
-    color: #e0e0e0;
+    color: var(--white);
 }
 
 .login__link:first-child{
     margin-bottom: 1rem;
 }
 .login__link--yellow{
-    color: #ffea00;
+    color: var(--secondary-color);
 }
+
+/**Formulario**/
 
 .form__field{
     margin-bottom: 3rem;
@@ -71,8 +80,9 @@ a {
 
 .form__label{
     display: block;
-    margin-bottom: 0.5rem;
-    color: #e0e0e0;
+    margin-bottom: 0.8rem;
+    color: var(--white);
+    font-size: 2rem;
 }
 
 .form__input{
@@ -82,13 +92,13 @@ a {
     font-size: 1.7rem;
     background-color: #1a1a1a;
     border: 1px solid #333333;
-    color: #ffffff;
+    color: var(--white);
     outline: none;
 }
 
 .form__input:focus,
 .form__input:active{
-    border: 1px solid #ffd700;
+    border: 1px solid var(--secondary-color);
     box-shadow: 0 0 0 3rem rgba(255, 215, 0, 0.3);
 }
 
@@ -97,9 +107,9 @@ a {
     padding: 1.5rem;
     border-radius: 1rem;
     font-size: 2rem;
-    background-color: #ffd700;
+    background-color: var(--secondary-color);
     border: none;
-    color: #000000;
+    color: var(--white);
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.2s ease;
