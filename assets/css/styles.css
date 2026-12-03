@@ -13,6 +13,7 @@ html {
 body {
     font-size: 1.875rem;
     font-family: 'Open Sans', sans-serif;
+    background-color: #000;
 }
 
 :is(h1, h2, h3, h4) {
@@ -26,6 +27,46 @@ body {
     justify-content: center;
 }
 
-.login__container{
-   
+.login__content{
+   background-color: rgba(20, 20, 20, 0.9);
+   border-radius: 2rem;
+   padding: 4rem;
+   max-width: 45rem;
+   width: 90%;
+   box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.6);
+   border: 1px solid rgba(255, 255, 0, 0.2);
+}
+
+.login__title{
+    color: #ffd700;
+    text-align: center;
+    font-size: 3.2rem;
+    margin-bottom: 3.6rem;
+}
+
+.form__field{
+    margin-bottom: 3rem;
+}
+
+.form__label{
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #e0e0e0;
+}
+
+.form__input{
+    width: 100%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.7rem;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    color: #ffffff;
+    outline: none;
+}
+
+.form__input:focus,
+.form__input:active{
+    border: 1px solid #ffd700;
+    box-shadow: 0 0 0 3rem rgba(255, 215, 0, 0.3);
 }
