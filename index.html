@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio de sesión</title>
     <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/new-login/plugins/css/all.min.css">
 </head>
 
 <body>
@@ -13,14 +14,24 @@
         <section class="login__content">
             <h1 class="login__title">Iniciar Sesión</h1>
 
-            <form class="form">
+            <form class="form" id="formLogin" novalidate>
                 <div class="form__field">
                     <label class="form__label" for="email">Correo electrónico</label>
-                    <input class="form__input" type="email" id="email" placeholder="Ej. john@example.com" />
+                    <input 
+                    class="form__input" 
+                    type="email" 
+                    id="email" 
+                    placeholder="Ej. john@example.com" />
                 </div>
                 <div class="form__field">
                     <label class="form__label" for="password">Contraseña</label>
-                    <input class="form__input" type="password" id="password" placeholder="••••••" />
+                    <input 
+                    class="form__input" 
+                    type="password" 
+                    id="password" 
+                    placeholder="••••••" 
+                    autocomplete="off"
+                    />
                 </div>
                 <button class="form__button" type="submit">Iniciar sesión</button>
             </form>
@@ -30,6 +41,9 @@
             </nav>
         </section>
     </main>
+
+    <script src="/assets/new-login/plugins/js/all.min.js"></script>
+    <script src="/assets/js/main.js" type="module"></script>
 </body>
 
 </html>
