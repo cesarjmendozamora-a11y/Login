@@ -1,5 +1,5 @@
-import { validator } from "../../utils/validator.js";
-import { showAlert } from "../../utils/showAlert.js";
+import { validator } from '../../utils/validator.js';
+import { showAlert } from '../../utils/showAlert.js';
 
 export const setupFormForgot = () => {
     const form = document.querySelector('#formForgot');
