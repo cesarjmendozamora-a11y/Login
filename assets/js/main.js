@@ -1,32 +1,10 @@
-const span = document.querySelectorAll('.form__icons');
+import {initAppUI} from './init/initUI/initAppUI.js';
+import {initAppForms} from './init/initForms/initAppForms.js';
 
-document.addEventListener("DOMContentLoaded", () => {
-    
-    setupPasswordToggle();
-
-})
-
+document.addEventListener('DOMContentLoaded', () => {
+    initAppUI();
+    initAppForms();
+});
 
 
-const setupPasswordToggle = () => {
-    document.querySelectorAll('.form__icons').forEach(element => {
-        
-        element.addEventListener('click', () => {
-            const field = element.closest('.form__field--password');
-            const input = field.querySelector('.form__input');
-            const icon = field.querySelector('.form__icon');
 
-            if (input) {
-                if (input.type === 'password') {
-                    input.type = 'text';
-                    icon.classList.remove('fa-eye');
-                    icon.classList.add('fa-eye-slash');
-                } else {
-                    input.type = 'password';
-                    icon.classList.remove('fa-eye-slash');
-                    icon.classList.add('fa-eye');
-                }
-            }
-        });
-    });
-}
