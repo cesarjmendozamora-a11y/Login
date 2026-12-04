@@ -123,4 +123,18 @@ a {
     }
 }
 
+.form__field--password{
+    position: relative;
+}
 
+.form__icons{
+    position: absolute;
+    top: 4.3rem;
+    right: 1rem;
+    cursor: pointer;
+}
+
+.form__icon{
+    color: #e1e1e1;
+    font-size: 1.8rem;
+}
