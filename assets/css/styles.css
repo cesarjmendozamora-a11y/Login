@@ -138,3 +138,37 @@ a {
     color: #e1e1e1;
     font-size: 1.8rem;
 }
+
+/** Alertas **/
+.alert {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: var(--white);
+    animation: downAlert 0.6s ease;
+}
+
+.text-alert {
+    order: 1;
+}
+
+.error {
+    color: #ffb0b0
+}
+
+.success {
+    color: #02e602;
+}
+
+@keyframes downAlert {
+    0% {
+        transform: translateY(-1rem);
+        opacity: 0;
+    }
+    
+    110%  {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

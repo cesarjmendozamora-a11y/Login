@@ -1,4 +1,5 @@
 import { validator } from '../../utils/validator.js';
+import { showAlert } from '../../utils/showAlert.js';
 
 export const setupFormRegister = () => {
     const form = document.querySelector('#formRegister');
@@ -13,26 +14,26 @@ export const setupFormRegister = () => {
         const repeat_Password = document.querySelector('#repeat_password').value;
 
         if (!string(name, 3, 50)) {
-            console.log('El nombre es obligatorio y debe tener entre 3 y 50 caracteres');
+            showAlert('El nombre es obligatorio y debe tener entre 3 y 50 caracteres.', 'error');
             return;
         }
 
         if (!isEmail(email)) {
-            console.log('Oops! Esto no parece un correo electrónico.');
+            showAlert('Oops! Esto no parece un correo electrónico.', 'error');
             return;
         }
 
         if (!isPassword(password)) {
-            console.log('La contraseña debe tener mínimo 8 caracteres, incluir al menos una letra mayúscula, una letra minúscula y uno de estos caracteres especiales: (! @ $ & *)');
+            showAlert('La contraseña debe tener mínimo 8 caracteres, incluir al menos una letra mayúscula, una letra minúscula y uno de estos caracteres especiales: (! @ $ & *)', 'error');
             return;
         }
 
         if (!match(password, repeat_Password)) {
-            console.log('Las contraseñas no son iguales');
+            showAlert('Las contraseñas no son iguales', 'error');
             return;
         }
 
-        console.log('passed....');
+        //TODO : enviar los datos al servidor
 
         
     
